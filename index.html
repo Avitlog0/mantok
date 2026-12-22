@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0B18">
+  <meta name="description" content="MANTOK: Your fandom. Your world.">
+  <title>MANTOK: Your fandom. Your world.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">MANTOK<span>.</span></a>
+    <a class="button" href="#join">Join MANTOK</a>
+  </header>
+  <p class="demo-note">Preview version: posts, votes and comments reset when you refresh.</p>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#discussions">Discussions</a>
+      <a href="#communities">Communities</a>
+      <a href="#explore">Explore</a>
+    </nav>
+
+    <main>
+      <section id="home" class="view">
+        <div class="welcome">
+          <h1>Enter your fandom.</h1>
+          <p>Watch it. Discuss it. Share it.</p>
+        </div>
+        <form class="row" id="composer">
+          <input id="post-input" maxlength="500" placeholder="What's happening in your fandom?" aria-label="Write a post" required>
+          <button class="button">Post</button>
+        </form>
+        <div id="feed"></div>
+      </section>
+
+      <section id="videos" class="view">
+        <h2>Videos</h2>
+        <p class="card">Videos are coming soon. For now, join the conversation on Home.</p>
+      </section>
+
+      <section id="discussions" class="view">
+        <h2>Discussions</h2>
+        <div id="discussion-list"></div>
+      </section>
+
+      <section id="communities" class="view">
+        <h2>Communities</h2>
+        <p class="card">Anime Fans</p>
+        <p class="card">Manga Readers</p>
+        <p class="card">Manhwa Universe</p>
+        <p class="card">Anime Art &amp; Creators</p>
+        <p class="muted">These are examples. Joining comes with accounts.</p>
+      </section>
+
+      <section id="explore" class="view">
+        <h2>Explore</h2>
+        <p class="card">#Anime</p>
+        <p class="card">#Manga</p>
+        <p class="card">#Manhwa</p>
+        <p class="card">#AnimeTheories</p>
+      </section>
+
+      <section id="join" class="view">
+        <h2>Join MANTOK</h2>
+        <p class="card">Sign-up isn't open yet. Accounts are the next major step.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>© 2026 MANTOK. Your fandom. Your world.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
